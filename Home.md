@@ -1,11 +1,11 @@
 
-1.How to call function inside a task ? giving example with code.  
+1. How to call the function inside a task? giving example with code.  
 
 Normally task can be a call function inside the task.    
-but calling task inside the function is not possible because task have delay elements and function not have any delay elements but wall clock as there.    
+but calling the task inside the function is not possible because task has delay elements and the function does not have any delay elements but a wall clock delay is there.      
 using the fork and join in inside the function to call the task is possible.  
 
-Please refer the below code for better understanding.  
+Please refer to the below code for a better understanding.  
  
 `module test;`  
 `initial`    
@@ -30,21 +30,21 @@ Please refer the below code for better understanding.
 
   `endmodule`  
 
- The below figure shows the output of calling function inside a task.  
+ The below figure shows the output of calling a function inside a task.  
 ![Untitled Diagram drawio (5)](https://user-images.githubusercontent.com/106074838/188263587-ca78385f-ccbc-4a7b-8a2f-5084f2aea67e.png)  
 
 The above screenshot is telling calling a task inside a function. 
-in inside function we calling task  by using fork-join process.
-Note: Before calling the task inside function, we have check the delay elements inside task if no delay elements are there than only we can call the task inside function. if delay is there in inside the task is not possible to call the task in inside function.      
+in the inside function we calling task by using the fork-join process.
+Note: Before calling the task inside a function, we have check the delay elements inside the task if no delay elements are there then only we can call the task inside function. if a delay is there inside the task is not possible to call the task in the inside function.      
 
 
 
-2.What is the output of x= 2 using repeat loop ?  
-In the repeat loop is used for repeating statements or operations for a fixed number of times.  
+2. What is the output of x= 2 using a repeat loop?  
+In the repeat loop is used for repeating statements or operations for a fixed number of times.    
 but here initially they give the value and value is 2     
-Statements will be repeat 2 times and 2 value will be incrementing to 3.     
+Statements will be repeated 2 times and 2 values will be incremented to 3.     
 
-Please refer the below code for better understanding.  
+Please refer to the below code for a better understanding.  
 
 `module test;`    
   `int x=2;`      
@@ -60,7 +60,7 @@ Please refer the below code for better understanding.
  
 `endmodule`   
 
-The below figure shows the output of Repeat loop.  
+The below figure shows the output of the Repeat loop.  
 ![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/106074838/188260448-466387c0-54b6-4767-b421-9bb4b83d0a9e.png)  
 
 
