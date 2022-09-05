@@ -68,7 +68,7 @@ The below figure shows the output of the Repeat loop.
 **Answer**: Dead code is code that doesn't affect your simulation or synthesis.   
 Examples of dead code are signals that are never used or conditions that are never triggered in code.  
 
-For better funding follow this link   
+For better understanding follow this link   
   
 4.**In the Foreach loop can we use a local variable in an inside module? by using the scope resolution operator?**  
 **Answer** : No  
@@ -88,7 +88,7 @@ in the foreach loop we use i as a variable and i variable is cant used in the in
 Normally As the name says forever loop will execute the statements inside the loop forever.  
 It can be said an indefinite iteration.  
 There are 2 ways to do the forever loop in for loop.  
-1. using if conditions and break statements inside the for loop.  
+1. using if conditions and break statements inside the for a loop.  
 2. $finish.
 
 * **using if conditions and break statements to terminate the loop**    
@@ -141,7 +141,7 @@ The below figure shows the output of the forever loop
 
 i++ post increment will increment the value of i, Return the original value that i held before being incremented.  
 
-for better understanding look the below code   
+for better understanding look at the below code   
 * pre increment code  
 `module post_pre;`  
 `int i=1;`  
@@ -154,7 +154,7 @@ for better understanding look the below code
   `$display("\t after pre-increment the value j is %0d",j);`  
 `end`  
 `endmodule`    
-In the above code was pre increment code, the i value initially 1 and we assigning i value to j with paralelly doing pre increment (++i) and assign to j.   
+In the above code was pre increment code, the i value initially 1 and we assigning i value to j with parallelly doing pre increment (++i) and assign to j.   
 
 * post increment code  
 `module post_pre;`  
@@ -168,9 +168,9 @@ In the above code was pre increment code, the i value initially 1 and we assigni
   `$display("\t after post-increment the value j is %0d",j);`  
 `end`  
 `endmodule`  
-In the above code was post increment code, the i value initially 1 and we assigning i value to j with paralelly doing post increment (i++) and assign to j.  but post increment value are not updated to the variable j.  
+In the above code was post increment code, the i value initially 1 and we assigning i value to j with parallelly doing post increment (i++) and assign to j.  but post increment value are not updated to the variable j.  
 
-The below figure shows the output of both pre increment and post increment 
+The below figure shows the output of both pre-increment and post-increment 
 ![Untitled Diagram drawio (7)](https://user-images.githubusercontent.com/106074838/188421237-1af9c422-9c64-4503-a679-e8677f4c0e7d.png)
 
 
