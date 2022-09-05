@@ -84,14 +84,14 @@ For better funding follow this link
 in the foreach loop we use i as a variable and i variable is cant used in the inside module because i refer to the only foreach block itself. not the entire module. and using the scope resolution operator is also not possible.  
 
 
-5.** How to use the forever loop using for loop condition manner?**  
+5.**How to use the forever loop using for loop condition manner**?   
 Normally As the name says forever loop will execute the statements inside the loop forever.  
 It can be said an indefinite iteration.  
 There are 2 ways to do the forever loop in for loop.  
 1. using if conditions and break statements inside the for loop.  
 2. $finish.
 
-**using if conditions and break statements to terminate the loop**    
+* **using if conditions and break statements to terminate the loop**    
  
 `module forever_for;`  
 
@@ -103,17 +103,17 @@ There are 2 ways to do the forever loop in for loop.
     `if(i==5)`  
       `break;`  
   `end`  
-`$display("-------------------------");`  
 `end`    
+`endmodule`  
 
 In the above code we use the for loop syntax to do the forever loop and inside the for loop **i=0;1;i++** The 2nd condition is 1 which means increment by 1 each time.   
 and terminate forever loop by using the if condition and break statements in if conditions we mention i=5 then break it will work 0 to 5 then exits the loop.  
 
 
 
-for better understanding go through the below codes    
+for better understanding go through the below output screenshot (fig number is )    
 
-**using $finish to terminate the forever loop**  
+* **using $finish to terminate the forever loop**  
 
 `module forever_for;`  
   `initial begin`  
@@ -131,7 +131,7 @@ for better understanding go through the below codes
 In the above code we use the for loop syntax to do the forever loop and inside the for loop **i=0;1;i++** The 2nd condition is 1 which means increment by 1 each time.  
 and terminate the forever loop by using a $finish statement. otherwise, it was an endless loop.    
 
-The below figure shows the output of the forever loop using $finish.  
+The below figure shows the output of the forever loop   
 ![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/106074838/188388444-a9060788-1faa-4cf9-b4b8-796d41bb6c70.png)  
 
 
