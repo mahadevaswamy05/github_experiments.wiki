@@ -7,12 +7,12 @@ using the fork and join in inside the function to call the task is possible.
 
 Please refer to the below code for a better understanding.  
  
-`module test;`  
-`initial`    
-  `repeat(4)`  
-`begin`  
-  `#3 void'(function_sum);`  
-`end`  
+             module test;  
+             initial    
+             repeat(4)  
+             begin  
+             #3 void'(function_sum);  
+             end  
 
 `//declaring function and function name is function_sum`    
   `function function_sum;`    
