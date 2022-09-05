@@ -35,7 +35,7 @@ Please refer to the below code for a better understanding.
 
 The above screenshot is telling calling a task inside a function. 
 in the inside function we calling task by using the fork-join process.
-Note: Before calling the task inside a function, we have check the delay elements inside the task if no delay elements are there then only we can call the task inside function. if a delay is there inside the task is not possible to call the task in the inside function.      
+Note: Before calling the task inside a function, we have check the delay elements inside the task if no delay elements are there then only we can call the task inside the function. if a delay is there inside the task is not possible to call the task in the inside function.      
 
 
 
@@ -64,8 +64,8 @@ Please refer to the below code for a better understanding.
 The below figure shows the output of the Repeat loop.  
 ![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/106074838/188260448-466387c0-54b6-4767-b421-9bb4b83d0a9e.png)  
 
-3.**What is dead code in system verilog?**  
-**answer**: Dead code is code that doesn't affect your simulation or synthesis.   
+3.**What is dead code in System Verilog?**  
+**Answer**: Dead code is code that doesn't affect your simulation or synthesis.   
 Examples of dead code are signals that are never used or conditions that are never triggered in code.  
 
 For better funding follow this link   
@@ -133,6 +133,45 @@ and terminate the forever loop by using a $finish statement. otherwise, it was a
 
 The below figure shows the output of the forever loop   
 ![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/106074838/188388444-a9060788-1faa-4cf9-b4b8-796d41bb6c70.png)  
+
+   
+6.**What is difference between ++i and i++ in sv** ?  
+**Answer** :   
+++i pre increment will increment the value of i, and then return the incremented value.  
+
+i++ post increment will increment the value of i, Return the original value that i held before being incremented.  
+
+for better understanding look the below code   
+* pre increment code  
+`module post_pre;`  
+`int i=1;`  
+`int j;`  
+`initial begin`  
+  `$display("\t the value of i is %0d",i);`  
+  `$display("\t the value of j is %0d",j);`  
+  `$display("\t assigning i value to j");`  
+  `j=++i;`  
+  `$display("\t after pre-increment the value j is %0d",j);`  
+`end`  
+`endmodule`    
+In the above code was pre increment code, the i value initially 1 and we assigning i value to j with paralelly doing pre increment (++i) and assign to j.   
+
+* post increment code  
+`module post_pre;`  
+`int i=1;`  
+`int j;`  
+`initial begin`  
+  `$display("\t the value of i is %0d",i);`  
+  `$display("\t the value of j is %0d",j);`  
+  `$display("\t assigning i value to j");`  
+  `j=i++;`  
+  `$display("\t after post-increment the value j is %0d",j);`  
+`end`  
+`endmodule`  
+In the above code was post increment code, the i value initially 1 and we assigning i value to j with paralelly doing post increment (i++) and assign to j.  but post increment value are not updated to the variable j.  
+
+The below figure shows the output of both pre increment and post increment 
+![Untitled Diagram drawio (7)](https://user-images.githubusercontent.com/106074838/188421237-1af9c422-9c64-4503-a679-e8677f4c0e7d.png)
 
 
  
