@@ -157,31 +157,31 @@ i++ post increment will increment the value of i, Return the original value that
 
 for a better understanding look at the below code   
 * pre-increment code  
-`module post_pre;`  
-`int i=1;`  
-`int j;`  
-`initial begin`  
-  `$display("\t the value of i is %0d",i);`  
-  `$display("\t the value of j is %0d",j);`  
-  `$display("\t assigning i value to j");`  
-  `j=++i;`  
-  `$display("\t after pre-increment the value j is %0d",j);`  
-`end`  
-`endmodule`    
+                        module post_pre; 
+                        int i=1;  
+                        int j;  
+                        initial begin  
+                        $display("\t the value of i is %0d",i);  
+                        $display("\t the value of j is %0d",j);  
+                        $display("\t assigning i value to j");  
+                        j=++i;  
+                        $display("\t after pre-increment the value j is %0d",j);  
+                        end  
+                        endmodule    
 In the above code is pre-increment code, i value initially 1 and we assigning i value to j with parallelly doing pre-increment (++i) and assign to j.   
 
 * post increment code  
-`module post_pre;`  
-`int i=1;`  
-`int j;`  
-`initial begin`  
-  `$display("\t the value of i is %0d",i);`  
-  `$display("\t the value of j is %0d",j);`  
-  `$display("\t assigning i value to j");`  
-  `j=i++;`  
-  `$display("\t after post-increment the value j is %0d",j);`  
-`end`  
-`endmodule`  
+                module post_pre;  
+                int i=1;  
+                int j;  
+                initial begin  
+                $display("\t the value of i is %0d",i);  
+                $display("\t the value of j is %0d",j);  
+                $display("\t assigning i value to j");  
+                j=i++;  
+                $display("\t after post-increment the value j is %0d",j);  
+                end    
+                endmodule  
 In the above code is post-increment code, the i value is initially 1 and we assign i value to j with parallelly doing post-increment (i++) and assign to j.  but post-increment values are not updated to the variable j.  
 
 The below figure shows the output of both pre-increment and post-increment 
@@ -191,23 +191,29 @@ The below figure shows the output of both pre-increment and post-increment
 
 7. Does the Repeat loop inside the break keyword work?  
 **Answer** :  
-we use the break keyword inside the repeat loop it will terminate the loop. and based on certain conditions.   
+  we use the break keyword inside the repeat loop it will terminate the loop. and based on certain conditions.   
 
 for a better understanding look at the below code  
 
-`module repeat_break;`  
-`int b;`  
-`initial begin`  
-      `repeat(5) begin`   
-        `$display("\tVlaue of b=%0d",b);`  
-          `b++;`  
-          `if(b==3)`  
-          `break;`  
-        `end` 
-      `end`    
-      `endmodule`  
+          module repeat_break;  
+          int b;  
+          initial begin  
+          repeat(5) begin   
+          $display("\tVlaue of b=%0d",b);  
+          b++;  
+          if(b==3)  
+          break;  
+          end 
+          end    
+          endmodule 
 
+
+The below figure shows the output of the repeat loop with the break keyword.   
 ![Untitled Diagram drawio (8)](https://user-images.githubusercontent.com/106074838/188438380-83f8c068-78f3-491d-9dec-3c1c5febf12c.png)  
+
+   
+
+
 
 
   
