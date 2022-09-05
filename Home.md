@@ -149,14 +149,14 @@ The below figure shows the output of the forever loop
 ***
   
  
-6.**What is difference between ++i and i++ in sv** ?  
+6.**What is difference between ++i and i++ in SV** ?  
 **Answer** :   
-++i pre increment will increment the value of i, and then return the incremented value.  
+++i pre-increment will increment the value of i and then return the incremented value.  
 
 i++ post increment will increment the value of i, Return the original value that i held before being incremented.  
 
-for better understanding look at the below code   
-* pre increment code  
+for a better understanding look at the below code   
+* pre-increment code  
 `module post_pre;`  
 `int i=1;`  
 `int j;`  
@@ -168,7 +168,7 @@ for better understanding look at the below code
   `$display("\t after pre-increment the value j is %0d",j);`  
 `end`  
 `endmodule`    
-In the above code was pre increment code, the i value initially 1 and we assigning i value to j with parallelly doing pre increment (++i) and assign to j.   
+In the above code is pre-increment code, i value initially 1 and we assigning i value to j with parallelly doing pre-increment (++i) and assign to j.   
 
 * post increment code  
 `module post_pre;`  
@@ -182,12 +182,39 @@ In the above code was pre increment code, the i value initially 1 and we assigni
   `$display("\t after post-increment the value j is %0d",j);`  
 `end`  
 `endmodule`  
-In the above code was post increment code, the i value initially 1 and we assigning i value to j with parallelly doing post increment (i++) and assign to j.  but post increment value are not updated to the variable j.  
+In the above code is post-increment code, the i value is initially 1 and we assign i value to j with parallelly doing post-increment (i++) and assign to j.  but post-increment values are not updated to the variable j.  
 
 The below figure shows the output of both pre-increment and post-increment 
 ![Untitled Diagram drawio (7)](https://user-images.githubusercontent.com/106074838/188421237-1af9c422-9c64-4503-a679-e8677f4c0e7d.png)  
 
 *** 
+
+7. Does the Repeat loop inside the break keyword work?  
+**Answer** :  
+we use the break keyword inside the repeat loop it will terminate the loop. and based on certain conditions.   
+
+for a better understanding look at the below code  
+
+`module repeat_break;`  
+`int b;`  
+`initial begin`  
+      `repeat(5) begin`   
+        `$display("\tVlaue of b=%0d",b);`  
+          `b++;`  
+          `if(b==3)`  
+          `break;`  
+        `end` 
+      `end`    
+      `endmodule`  
+
+![Untitled Diagram drawio (8)](https://user-images.githubusercontent.com/106074838/188438380-83f8c068-78f3-491d-9dec-3c1c5febf12c.png)  
+
+
+  
+
+
+   
+
 
 
 
