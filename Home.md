@@ -3,38 +3,34 @@
 
 **Answer**: Normally task can be a call function inside the task.    
 but calling the task inside the function is not possible because task has delay elements and the function does not have any delay elements but a wall clock delay is there.      
-using the fork and join in inside the function to call the task is possible.  
+using the fork and join_none in inside the function to call the task is possible.  
 
 Please refer to the below code for a better understanding.  
  
              module test;  
-             initial    
-             repeat(4)  
-             begin  
-             #3 void'(function_sum);  
+             initial begin  
+             void'(function_sum);  
              end  
+   
+             function function_sum;    
+             $display($time, "\t function");   
+             fork 
+             task_sum;
+             join_none
+             endfunction  
 
-`//declaring function and function name is function_sum`    
-  `function function_sum;`    
-    `$display($time, "\t function");`  
-`using fork and join inside the function`  
-`fork` 
-    `task_sum;`
-  `join`
-  `endfunction`  
+             task task_sum;    
+             # 5 $display($time,"\t task");   
+             endtask  
 
-`//declaring task and task name is task_sum `   
-  `task task_sum;`    
-    `$display($time,"\t task");`   
-  `endtask`  
-
-  `endmodule`  
+             endmodule  
 
  The below figure shows the output of calling a function inside a task.  
-![Untitled Diagram drawio (5)](https://user-images.githubusercontent.com/106074838/188263587-ca78385f-ccbc-4a7b-8a2f-5084f2aea67e.png)  
+![Untitled Diagram drawio (9)](https://user-images.githubusercontent.com/106074838/188474636-7609f629-5713-46ff-bfbd-c9753fd06b99.png)
+  
 
 The above screenshot is telling calling a task inside a function. 
-in the inside function we calling task by using the fork-join process.
+In the inside function we calling task by using the fork-join_none process.  
 Note: Before calling the task inside a function, we have check the delay elements inside the task if no delay elements are there then only we can call the task inside the function. if a delay is there inside the task is not possible to call the task in the inside function.    
 
 ***
@@ -218,12 +214,19 @@ The below figure shows the output of the repeat loop with the break keyword.
 
 8.**what is the difference between If and unique if statements**?    
 Answer :  
+|SL.No|condition | if |unique if |
+|-----|----------|----|----------|
+|1.|only one conditional expression is true|execute the set of statements inside the true conditional block|execute the set of statements inside the true conditional block|  
+|2.|more than one conditional expression is true|executes the first true conditional block statements, no warning display|executes the first true conditional block statements, a warning display|
+|3.|none of the conditional expressions is true without else|execute the statements out from the conditional block, no warning display|execute the statements out from the conditional block, a warning display|  
 
 
 
+***
 
 9.**what is the difference between If and priority if statements**?  
-Answer :
+Answer :  
+
   
 
    
