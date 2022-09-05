@@ -126,18 +126,18 @@ for better understanding go through the below output screenshot (fig number is )
 
 * **using $finish to terminate the forever loop**  
 
-`module forever_for;`  
-  `initial begin`  
-  `$display("-----forever loop output ---");`  
-  `for (int i=0;1;i++)`    
-  `begin`  
-  `#4  $display("\t value of i = %0d", i);`    
-  `end`   
-`end`  
-  `initial begin`  
-  `#21 $finish;`  
-  `end`  
-`endmodule` 
+                  module forever_for;`  
+                 initial begin  
+                 $display("-----forever loop output ---");  
+                 for (int i=0;1;i++)    
+                 begin  
+                 #4  $display("\t value of i = %0d", i);    
+                 end   
+                 end  
+                 initial begin   
+                 #21 $finish;  
+                 end    
+                 endmodule 
 
 In the above code we use the for loop syntax to do the forever loop and inside the for loop **i=0;1;i++** The 2nd condition is 1 which means increment by 1 each time.  
 and terminate the forever loop by using a $finish statement. otherwise, it was an endless loop.    
@@ -156,21 +156,24 @@ The below figure shows the output of the forever loop
 i++ post increment will increment the value of i, Return the original value that i held before being incremented.  
 
 for a better understanding look at the below code   
-* pre-increment code  
-                        module post_pre; 
-                        int i=1;  
-                        int j;  
-                        initial begin  
-                        $display("\t the value of i is %0d",i);  
-                        $display("\t the value of j is %0d",j);  
-                        $display("\t assigning i value to j");  
-                        j=++i;  
-                        $display("\t after pre-increment the value j is %0d",j);  
-                        end  
-                        endmodule    
+* pre-increment code
+ 
+                module post_pre; 
+                int i=1;  
+                int j;  
+                initial begin  
+                $display("\t the value of i is %0d",i);  
+                $display("\t the value of j is %0d",j);  
+                $display("\t assigning i value to j");  
+                j=++i;  
+                $display("\t after pre-increment the value j is %0d",j);  
+                end  
+                endmodule     
+ 
 In the above code is pre-increment code, i value initially 1 and we assigning i value to j with parallelly doing pre-increment (++i) and assign to j.   
 
 * post increment code  
+
                 module post_pre;  
                 int i=1;  
                 int j;  
