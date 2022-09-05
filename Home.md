@@ -35,7 +35,10 @@ Please refer to the below code for a better understanding.
 
 The above screenshot is telling calling a task inside a function. 
 in the inside function we calling task by using the fork-join process.
-Note: Before calling the task inside a function, we have check the delay elements inside the task if no delay elements are there then only we can call the task inside the function. if a delay is there inside the task is not possible to call the task in the inside function.      
+Note: Before calling the task inside a function, we have check the delay elements inside the task if no delay elements are there then only we can call the task inside the function. if a delay is there inside the task is not possible to call the task in the inside function.    
+
+***
+   
 
 
 
@@ -62,13 +65,19 @@ Please refer to the below code for a better understanding.
 `endmodule`   
 
 The below figure shows the output of the Repeat loop.  
-![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/106074838/188260448-466387c0-54b6-4767-b421-9bb4b83d0a9e.png)  
+![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/106074838/188260448-466387c0-54b6-4767-b421-9bb4b83d0a9e.png)   
+
+***
+
 
 3.**What is dead code in System Verilog?**  
 **Answer**: Dead code is code that doesn't affect your simulation or synthesis.   
 Examples of dead code are signals that are never used or conditions that are never triggered in code.  
 
 For better understanding follow this link   
+
+***
+
   
 4.**In the Foreach loop can we use a local variable in an inside module? by using the scope resolution operator?**  
 **Answer** : No  
@@ -82,6 +91,8 @@ For better understanding follow this link
 `$display(" out of loop ");`  
 
 in the foreach loop we use i as a variable and i variable is cant used in the inside module because i refer to the only foreach block itself. not the entire module. and using the scope resolution operator is also not possible.  
+
+***
 
 
 5.**How to use the forever loop using for loop condition manner**?   
@@ -134,7 +145,10 @@ and terminate the forever loop by using a $finish statement. otherwise, it was a
 The below figure shows the output of the forever loop   
 ![Untitled Diagram drawio (6)](https://user-images.githubusercontent.com/106074838/188388444-a9060788-1faa-4cf9-b4b8-796d41bb6c70.png)  
 
-   
+
+***
+  
+ 
 6.**What is difference between ++i and i++ in sv** ?  
 **Answer** :   
 ++i pre increment will increment the value of i, and then return the incremented value.  
@@ -171,7 +185,12 @@ In the above code was pre increment code, the i value initially 1 and we assigni
 In the above code was post increment code, the i value initially 1 and we assigning i value to j with parallelly doing post increment (i++) and assign to j.  but post increment value are not updated to the variable j.  
 
 The below figure shows the output of both pre-increment and post-increment 
-![Untitled Diagram drawio (7)](https://user-images.githubusercontent.com/106074838/188421237-1af9c422-9c64-4503-a679-e8677f4c0e7d.png)
+![Untitled Diagram drawio (7)](https://user-images.githubusercontent.com/106074838/188421237-1af9c422-9c64-4503-a679-e8677f4c0e7d.png)  
+
+*** 
+
+
+
 
 
  
