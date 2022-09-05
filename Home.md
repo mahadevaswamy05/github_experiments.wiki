@@ -209,8 +209,22 @@ for a better understanding look at the below code
           endmodule 
 
 
+In the above code is repeat loop with break keyword, we are declaring the repeat loop it will be executed 5 times but using the break keyword to terminate the loop in a 3rd execution time cycle itself.  
+       
 The below figure shows the output of the repeat loop with the break keyword.   
 ![Untitled Diagram drawio (8)](https://user-images.githubusercontent.com/106074838/188438380-83f8c068-78f3-491d-9dec-3c1c5febf12c.png)  
+***
+
+
+8.**what is the difference between If and unique if statements**?    
+Answer :  
+
+
+
+
+9.**what is the difference between If and priority if statements**?  
+Answer :
+  
 
    
 
