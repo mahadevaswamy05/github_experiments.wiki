@@ -50,19 +50,18 @@ Statements will be repeated 2 times and 2 values will be incremented to 3.
 
 Please refer to the below code for a better understanding.  
 
-`module test;`    
-  `int x=2;`      
-  `initial begin`      
-     `$display("output of repeat(x=2) is ");`     
-    `repeat(x)`     
-    `begin`    
-      `$display("The value of x is %0d", x);`   
-      `x++;`  
-    `end`    
-  `$display("---------------------");`  
-  `end`  
+                    module test;    
+                    int x=2;      
+                    initial begin      
+                    $display("output of repeat(x=2) is ");     
+                    repeat(x)     
+                    begin    
+                    $display("The value of x is %0d", x);   
+                    x++;  
+                   end    
+                   end  
  
-`endmodule`   
+                   endmodule   
 
 The below figure shows the output of the Repeat loop.  
 ![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/106074838/188260448-466387c0-54b6-4767-b421-9bb4b83d0a9e.png)   
@@ -82,13 +81,13 @@ For better understanding follow this link
 4.**In the Foreach loop can we use a local variable in an inside module? by using the scope resolution operator?**  
 **Answer** : No  
 
-`int array[5]`  
-`foreach(array[i])`  
-`begin`  
-`array[i]=i;`  
-`$display("\tarray[%0d]=%0d",i,array[i]);`  
-`end`  
-`$display(" out of loop ");`  
+                        int array[5]  
+                        foreach(array[i])  
+                        begin  
+                        array[i]=i;  
+                        $display("\tarray[%0d]=%0d",i,array[i]);  
+                        end  
+                        $display(" out of loop ");  
 
 in the foreach loop we use i as a variable and i variable is cant used in the inside module because i refer to the only foreach block itself. not the entire module. and using the scope resolution operator is also not possible.  
 
@@ -104,18 +103,17 @@ There are 2 ways to do the forever loop in for loop.
 
 * **using if conditions and break statements to terminate the loop**    
  
-`module forever_for;`  
-
-  `initial begin`  
-  `$display("-----forever loop output ---");`  
-   `for (int i=0;1;i++)`  
-  `begin`  
-  `#4  $display("\t value of i = %0d", i);`  
-    `if(i==5)`  
-      `break;`  
-  `end`  
-`end`    
-`endmodule`  
+                        module forever_for;  
+                        initial begin  
+                        $display("-----forever loop output ---");  
+                        for (int i=0;1;i++)  
+                        begin  
+                        #4  $display("\t value of i = %0d", i);  
+                        if(i==5)  
+                        break;  
+                        end 
+                        end    
+                        endmodule    
 
 In the above code we use the for loop syntax to do the forever loop and inside the for loop **i=0;1;i++** The 2nd condition is 1 which means increment by 1 each time.   
 and terminate forever loop by using the if condition and break statements in if conditions we mention i=5 then break it will work 0 to 5 then exits the loop.  
