@@ -1,7 +1,7 @@
 
-1. How to call the function inside a task? giving example with code.  
+1.**How to call the function inside a task? giving example with code.**
 
-Normally task can be a call function inside the task.    
+**Answer**: Normally task can be a call function inside the task.    
 but calling the task inside the function is not possible because task has delay elements and the function does not have any delay elements but a wall clock delay is there.      
 using the fork and join in inside the function to call the task is possible.  
 
@@ -39,8 +39,9 @@ Note: Before calling the task inside a function, we have check the delay element
 
 
 
-2. What is the output of x= 2 using a repeat loop?  
-In the repeat loop is used for repeating statements or operations for a fixed number of times.    
+2.**What is the output of x= 2 using a repeat loop?**  
+
+**Answer**:In the repeat loop is used for repeating statements or operations for a fixed number of times.    
 but here initially they give the value and value is 2     
 Statements will be repeated 2 times and 2 values will be incremented to 3.     
 
@@ -62,6 +63,32 @@ Please refer to the below code for a better understanding.
 
 The below figure shows the output of the Repeat loop.  
 ![Untitled Diagram drawio (4)](https://user-images.githubusercontent.com/106074838/188260448-466387c0-54b6-4767-b421-9bb4b83d0a9e.png)  
+
+3.**What is dead code in system verilog?**  
+**answer**: Dead code is code that doesn't affect your simulation or synthesis.   
+Examples of dead code are signals that are never used or conditions that are never triggered in code.  
+
+For better funding follow this link   
+  
+4.**In the Foreach loop can we use a local variable in an inside module? by using the scope resolution operator?**  
+**Answer** : No  
+
+`int array[5]`  
+`foreach(array[i])`  
+`begin`  
+`array[i]=i;`  
+`$display("\tarray[%0d]=%0d",i,array[i]);`  
+`end`  
+`$display(" out of loop ");`  
+
+in the foreach loop we use i as a variable and i variable is cant used in the inside module because i refer to the only foreach block itself. not the entire module. and using the scope resolution operator is also not possible.  
+
+
+5.
+
+
+
+
 
 
 
