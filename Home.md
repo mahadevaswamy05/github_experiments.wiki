@@ -226,8 +226,12 @@ Answer :
 
 9.**what is the difference between If and priority if statements**?  
 Answer :  
-
-  
+|SL.No|condition | if |priority if |
+|-----|----------|----|----------|
+|1.|only one conditional expression is true|execute the set of statements inside the true conditional block|execute the set of statements inside the true conditional block|  
+|2.|more than one conditional expression is true|executes the first true conditional block statements, no warning display|executes the first true conditional block statements, no warning display|
+|3.|none of the conditional expressions is true without else|execute the statements out from the conditional block, no warning display|execute the statements out from the conditional block, a warning display|  
+ 
 
    
 
