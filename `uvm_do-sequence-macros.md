@@ -64,10 +64,15 @@ There are primarily **7** types of UVM macros that can be executed in the defaul
       endtask
 
        endclass  
+ 
 
-In the above example, Here we were trying the `uvm_do sequence macros method.  
-In that code, we were using only `uvm_do and `uvm_do_with   
-  
+           Example.1 - uvm_do macros
+
+
+In the above example, Here we were trying the uvm_do sequence macros method. In that code, we used only **uvm_do** and  **uvm_do_with** methods. 
+then more code explanations just refer the example 1. (starting code). while using the **uvm_do** method we can't customize the code things. this is the main drawback of the uvm_do macros. 
+and **uvm_do_with ** this work like an inline constraint method. 
+
 
 
 **GitHub lab code link** :
@@ -75,8 +80,15 @@ In that code, we were using only `uvm_do and `uvm_do_with
 **GitHub log code link** :   
 
 * **output snap** 
+![Untitled Diagram drawio (19)](https://user-images.githubusercontent.com/106074838/198849258-a557b6bf-126b-47e5-a7fd-5207a8baf06b.png)
+
+           output.1 - output for uvm_do macros 
+
+In the above output, we were using uvm_do macros to generate the sequence. And in that output first tree output is **uvm_do** which prints some random values and the second tree output is **uvm_do_with** 4 and 6 values only. 
 
 
+***
+ 
 
   
 
