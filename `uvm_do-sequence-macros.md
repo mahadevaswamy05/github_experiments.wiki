@@ -31,13 +31,48 @@ There are primarily **7** types of UVM macros that can be executed in the defaul
 
       Figure. The above figure shows the 'uvm_do sequence macros 
 
-* **Example** 
+* **Example**  
 
 
+       class sequence1 extends uvm_sequence#(transaction);
+        `uvm_object_utils(sequence1)
 
-**GitHub lab code link **
+        function new(input string name="sequence1");
+        super.new(name);
+        endfunction
 
-**GitHub log code link**  
+  
+       virtual task pre_body();
+
+       `uvm_info("SEQ1","Pre-Body",UVM_MEDIUM)
+        endtask
+
+        virtual task body();
+        `uvm_info("SEQ1","Body",UVM_MEDIUM)
+        repeat(1) begin
+        `uvm_do(req)
+        req.print();
+        `uvm_do_with(req,{a==4;b==6;})
+        req.print();
+        `uvm_do_pri(req,5)
+        req.print(uvm_default_table_printer);
+        end
+      endtask
+
+      virtual task post_body();
+        `uvm_info("SEQ1","Post-Body",UVM_MEDIUM)
+      endtask
+
+       endclass  
+
+In the above example, Here we were trying the `uvm_do sequence macros method.  
+In that code, we were using only `uvm_do and `uvm_do_with   
+  
+
+
+**GitHub lab code link** :
+
+**GitHub log code link** :   
 
 * **output snap** 
 
