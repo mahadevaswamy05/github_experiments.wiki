@@ -4,8 +4,8 @@
 
 Signals | Source | Supporting Version | Description | 
 -- | -- | --| --|
-ARADDR[31:0]| Master | AXI3 and AXI4 | Address for write request |
-ARID[x:0] | Master | AXI3 and AXI4 | Provides ID for each transaction |
+ARID[x:0] | Master | AXI3 and AXI4 | Provides ID for each transaction |    
+ARADDR[31:0]| Master | AXI3 and AXI4 | Address for write request |   
 ARLEN[7:0] |   Master | AXI4  | No.of transfers support in each transaction |
 ARSIZE[2:0]| Master | AXI3 and AXI4 | No. of bytes to be  transfer in each beat |
 ARBURST[1:0]| Master | AXI3 and AXI4 | Indicates type of burst to be performed |
